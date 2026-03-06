@@ -1,0 +1,25 @@
+.col{
+    text-align: center;
+    border: 2.23456789px solid lightgreen;
+    padding: 40px;
+    font-weight: 500;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.col:nth-child(1){
+    background-color: lightcoral;
+}
+.col:nth-child(2){  
+    background-color: lightcyan;
+}
+
+.col:nth-child(3){
+    background-color: lightgoldenrodyellow;
+}
+
+
+.col:hover{
+    transform: scale(1,05);
+    background-color: burlywood;
+}
